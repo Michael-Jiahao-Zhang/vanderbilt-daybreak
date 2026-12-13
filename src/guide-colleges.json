@@ -1,0 +1,113 @@
+{
+  "kissam": {
+    "zh": [
+      "Warren College 和 Moore College 的学生都来这里吃饭、上课和聚会。",
+      "楼里的 The Kitchen at Kissam 专做无麸质餐食。二楼的 C216 教室有 60 个固定座位，课桌内置电源插座。小组讨论则可以预约能坐 12 人的 C105。"
+    ],
+    "en": [
+      "Students from Warren College and Moore College meet here for meals, classes and social events.",
+      "The Kitchen at Kissam serves a gluten-free menu. Upstairs, classroom C216 has 60 fixed seats and power outlets built into the tables. For a smaller study group, students can reserve C105, which seats 12."
+    ],
+    "sources": [
+      {"title": "Kissam Center · Student Affairs", "url": "https://www.vanderbilt.edu/student-affairs/student-centers/kissam-center/"},
+      {"title": "On-Campus Dining", "url": "https://www.vanderbilt.edu/dining/where-to-dine/on-campus-dining/"}
+    ]
+  },
+  "ingram": {
+    "zh": [
+      "这座学院哥特式书院有三处庭院，住在这里的学生从大二到大四都有。",
+      "书院于 2018 年 8 月迎来首批住户，楼里还为担任院长的教师设了一套公寓。学生可以在公共厨房一起做饭，去自习室温书，或到表演艺术工作室排练。"
+    ],
+    "en": [
+      "Sophomores, juniors and seniors share this Collegiate Gothic residential college with three courtyards.",
+      "The college welcomed its first residents in August 2018 and includes an apartment for the faculty head of college. Students can cook together in the community kitchen, use the study rooms or rehearse in the performing arts studio."
+    ],
+    "sources": [
+      {"title": "Self-Guided Tour · Undergraduate Admissions", "url": "https://admissions.vanderbilt.edu/self-guided-tour/"},
+      {"title": "Past Projects · Facilities", "url": "https://www.vanderbilt.edu/facilities/pdc/past-projects/"}
+    ]
+  },
+  "zeppos": {
+    "zh": [
+      "从 Zeppos College 旁的高塔望去，能看到 Centennial Park 和纳什维尔市中心。",
+      "书院为高年级本科生提供住宿，餐厅主打地中海风味。旁边的 West End Tower 于 2021 年建成，设有 17 间套房，接待访问学者等来宾，顶层可举办会议和招待会。"
+    ],
+    "en": [
+      "From the tower beside Zeppos College, you can see Centennial Park and downtown Nashville.",
+      "The college houses upper-division undergraduates and has a dining hall inspired by Mediterranean cuisine. Completed in 2021, West End Tower has 17 suites for visiting scholars and other guests, with space for conferences and receptions on the top floor."
+    ],
+    "sources": [
+      {"title": "West End Tower · Conferences", "url": "https://www.vanderbilt.edu/conferences/west-end-tower/"},
+      {"title": "Self-Guided Tour · Undergraduate Admissions", "url": "https://admissions.vanderbilt.edu/self-guided-tour/"}
+    ]
+  },
+  "wyatt": {
+    "zh": [
+      "Peabody Lawn 南端的圆顶下，如今是教育与人类发展领域师生上课的地方。",
+      "大楼建于 1914 至 1915 年，原名 Social Religious Building，曾有音乐图书馆，地下室还设过游泳池。学校在 2000 年为大楼更名，纪念 Faye 和 Joe Wyatt。"
+    ],
+    "en": [
+      "Beneath the dome at the south end of Peabody Lawn, students study education and human development.",
+      "Built in 1914 and 1915 as the Social Religious Building, it once housed a music library and even a basement swimming pool. Vanderbilt renamed the building in 2000 to honor Faye and Joe Wyatt."
+    ],
+    "sources": [
+      {"title": "Self-Guided Tour · Undergraduate Admissions", "url": "https://admissions.vanderbilt.edu/self-guided-tour/"},
+      {"title": "The Faye and Joe Wyatt Center · Library News Online", "url": "https://newsonline.library.vanderbilt.edu/2021/08/vanderbilts-historic-buildings-the-faye-and-joe-wyatt-center/"}
+    ]
+  },
+  "peabody": {
+    "zh": [
+      "在这座服务于教育与人类发展学科的图书馆里，学生既能查资料，也能动手制作教具。",
+      "想备一堂课，可以先去 306 室挑选儿童和青少年读物，连盲文书和有声书也找得到。307 室收藏了从学前班到高中阶段的教学材料，302 室的 Design Studio 则备有裁纸机和装订机。"
+    ],
+    "en": [
+      "At this library for education and human development, students can research a topic and make their own teaching materials.",
+      "To plan a lesson, start in Room 306 with books for children and teens, including braille editions and audiobooks. Room 307 holds teaching materials from preschool through high school. The Design Studio in Room 302 has a paper cutter and a binding machine."
+    ],
+    "sources": [
+      {"title": "Peabody Library · Heard Libraries", "url": "https://www.library.vanderbilt.edu/peabody/"},
+      {"title": "Curriculum Materials Center", "url": "https://researchguides.library.vanderbilt.edu/CMC"}
+    ]
+  },
+  "commons": {
+    "zh": [
+      "十栋新生宿舍的学生都来这里吃饭、健身，楼里还摆着一架三角钢琴。",
+      "除了大餐厅，楼里还有小餐室，方便几位师生围坐用餐。想找地方一起温习功课，可以预约一楼 107 室的 Fireside Lounge，里面有壁炉和落地窗，能坐 10 人。"
+    ],
+    "en": [
+      "First-year students from all ten houses come here for meals, workouts and a chance to play the grand piano.",
+      "Alongside the main dining hall, smaller dining rooms give students and faculty a place to share a meal. For a study session, groups can reserve the Fireside Lounge in Room 107 on the first floor. It seats ten and has a fireplace and floor-to-ceiling windows."
+    ],
+    "sources": [
+      {"title": "Commons Center · Student Affairs", "url": "https://www.vanderbilt.edu/student-affairs/student-centers/commons-center/"},
+      {"title": "Self-Guided Tour · Undergraduate Admissions", "url": "https://admissions.vanderbilt.edu/self-guided-tour/"}
+    ]
+  },
+  "blair": {
+    "zh": [
+      "在音乐学院的三座演出厅里，既能听到学生独奏，也能欣赏整支管弦乐团的演出。",
+      "校管弦乐团在有 547 个座位的 Ingram Hall 演出。师生独奏会多在 Turner Hall 举行，那里有两架施坦威三角钢琴和一架管风琴。70 座的 Choral Hall 也会举办大师课。"
+    ],
+    "en": [
+      "Blair’s three performance halls accommodate everything from a student solo recital to a full orchestra.",
+      "The Vanderbilt Orchestra performs in the 547-seat Ingram Hall. Faculty and students give most of their solo recitals in Turner Hall, which has two Steinway concert grands and a pipe organ. The 70-seat Choral Hall hosts master classes."
+    ],
+    "sources": [
+      {"title": "Facilities · Blair School of Music", "url": "https://blair.vanderbilt.edu/events/facilities/"}
+    ]
+  },
+  "mall": {
+    "zh": [
+      "沿着两排带立柱的砖楼望去，草坪尽头就是 Wyatt Center 的圆顶。",
+      "1912 年的校园规划已经勾勒出这片绿地的轮廓。放大 1925 年的航拍照片，就能看见一排小树苗。校方树木园把老照片与树木分布图叠在一起，发现当年种树苗的地方，如今已是绿树成行。"
+    ],
+    "en": [
+      "Look between the rows of columned brick buildings to see the dome of Wyatt Center at the end of the lawn.",
+      "The 1912 campus plan laid out this green. Look closely at an aerial photograph from 1925 and you can pick out a row of saplings. When the Vanderbilt Arboretum overlaid a tree map on the photograph, the saplings lined up with a row of mature trees."
+    ],
+    "sources": [
+      {"title": "The Trees of Peabody College · Vanderbilt Arboretum", "url": "https://my.vanderbilt.edu/trees/2015/10/the-trees-of-peabody-college/"},
+      {"title": "Magnolia Lawn (Part 1) · Vanderbilt Arboretum", "url": "https://my.vanderbilt.edu/trees/2015/10/magnolia-lawn/"}
+    ]
+  }
+}

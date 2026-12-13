@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10110f">
+<title>Vanderbilt · The Hills at Daybreak</title>
+<meta name="description" content="A short film and independent virtual tour of Vanderbilt University in Nashville, Tennessee.">
+<link rel="icon" href="sun.svg">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#edcf98}
+body{margin:0;color:#fffbef;background:#10110f;font:1rem/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main{min-height:100vh;min-height:100svh;margin:auto;max-width:1792px;display:flex;flex-direction:column;padding:max(1.4rem,env(safe-area-inset-top)) 5vw max(1.4rem,env(safe-area-inset-bottom))}
+header,footer,.place,.links,.caption,nav{display:flex;align-items:center;gap:1.25rem;justify-content:space-between}
+header{padding-bottom:1.5rem}.place{font-size:.8rem;text-transform:uppercase;letter-spacing:.17em;gap:13px}
+.place img{width:38px}button,a{font:inherit;cursor:pointer;color:inherit;text-decoration:none;background:none;border:none;padding:0}
+button:hover,a:hover{color:var(--gold)}
+nav a,.links a{font-size:.94rem;border-bottom:1px solid #ffffff62;padding:.4rem 0}
+article{margin:auto 0}
+figure{position:relative;background:#000;overflow:hidden;isolation:isolate;margin:0}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:calc(100svh - 176px);object-fit:contain;background:#000}
+#watch{position:absolute;inset:0;width:100%;display:flex;gap:10px;align-items:center;justify-content:center;flex-direction:column;color:white;background:linear-gradient(180deg,#110e0805 5%,#100e0522 42%,#130e0766 84%,#130e0799)}
+#watch[hidden],[hidden]{display:none!important}
+#watch i{display:grid;place-items:center;background:#fffaf0;color:#111914;width:clamp(58px,6vw,90px);aspect-ratio:1;border-radius:50%;box-shadow:0 5px 35px #19120d55}
+#watch:hover i{background:var(--gold)}
+#watch svg{width:34%;margin-left:7%}
+#watch span{font-size:.94rem;font-weight:550;text-shadow:0 1px 6px #000}
+.caption{padding-top:1.3rem}
+h1{font:normal clamp(3.2rem,5.25vw,6rem)/1 Baskerville,"Times New Roman",serif;letter-spacing:-.043em;margin:0}
+.meta{color:var(--gold);font-size:.82rem;letter-spacing:.15em;text-transform:uppercase;margin:.65rem 0 0}
+.links{gap:1.4rem}
+footer{padding-top:1.5rem;color:#aaa99e;font-size:.83rem}
+footer a{color:var(--gold);white-space:nowrap}
+dialog{width:min(92vw,400px);color:#fff;background:#1c211b;border:1px solid #5a6157;border-radius:12px;padding:1.45rem}
+dialog::backdrop{background:#090b09cf}dialog p{line-height:1.7;margin:0 0 1.5em}dialog nav{color:var(--gold)}
+@media(max-width:740px){
+ main{padding-left:0;padding-right:0}
+ header,.caption,footer{margin:0 6vw}
+ .caption{display:block;padding-top:1.65rem}.links{justify-content:flex-start;gap:1.45rem;margin-top:1.35rem;flex-wrap:wrap}
+ .place{font-size:.76rem;letter-spacing:.115em;gap:10px}.place img{width:32px}
+ h1{font-size:clamp(3.6rem,15.2vw,6rem)}.meta{font-size:.75rem;letter-spacing:.125em}
+ footer{font-size:.79rem;gap:12px}.links a{font-size:.94rem}video{max-height:none}
+}
+@media(orientation:landscape) and (max-height:540px){main{padding:0}header{display:none}video{max-height:100svh}.caption,footer{margin:0 5vw 1.3rem}.links{margin:0}}
+
+.repo-link{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:0;padding:0;flex:none;border-radius:50%;box-sizing:border-box;vertical-align:middle}
+.repo-link img{width:19px;height:19px;filter:brightness(0) invert(1);opacity:.92;display:block}
+.repo-link:hover,.repo-link:focus-visible{background:#ffffff24;outline:1px solid #eacf9c}
+.header-links{display:flex;align-items:center;gap:12px}.header-links #lang{border-left:1px solid #fff5;padding-left:18px}
+@media(max-width:380px){.place{font-size:.69rem;letter-spacing:.08em}.header-links{gap:5px}.header-links #lang{padding-left:12px}}
+</style></head>
+<body>
+<main>
+<header><div class="place"><img src="sun.svg" alt="">Nashville, Tennessee</div><div class="header-links"><a class="repo-link" href="https://github.com/Michael-Jiahao-Zhang/vanderbilt-daybreak" target="_blank" rel="noopener noreferrer" aria-label="GitHub · Vanderbilt Daybreak" title="GitHub"><img src="github.svg" alt="" width="19" height="19"></a><button id="lang">中文</button></div></header>
+<article>
+<figure>
+<video id="film" playsinline controls preload="none" poster="cover.jpg" width="1920" height="1080">
+<source media="(max-width: 950px), (pointer: coarse)" src="daybreak-mobile.mp4" type="video/mp4">
+<source src="daybreak.mp4" type="video/mp4">
+</video>
+<button id="watch" hidden><i><svg viewBox="0 0 32 36" fill="currentColor"><path d="M1 3Q1 0 4 2L30 17Q32 18 30 19L4 34Q1 36 1 33Z"/></svg></i><span id="cta">Play film · 00:40</span></button>
+</figure>
+<div class="caption">
+<div><h1>Vanderbilt</h1><p class="meta">The Hills at Daybreak · <span id="duration">00:40</span></p></div>
+<div class="links"><a id="photos" href="gallery.html">4K gallery ↗</a><a id="tour" href="campus.html">Explore in 3D ↗</a></div>
+</div>
+</article>
+<footer><span id="note">An independent 3D campus film</span><a id="direct" href="daybreak.mp4">Open MP4 ↗</a></footer>
+</main>
+<dialog id="size"><p id="warning"></p><nav><button id="stay"></button><a id="go" href="campus.html"></a></nav></dialog>
+<script>
+const el=s=>document.getElementById(s),v=el('film'),btn=el('watch'),compact=matchMedia('(max-width:950px),(pointer:coarse)').matches
+let zh=(new URL(location).searchParams.get('lang')||navigator.language).startsWith('zh')
+function lang(){
+ document.documentElement.lang=zh?'zh-Hans':'en'
+ const t=(a,b)=>zh?a:b,suffix=zh?'zh':'en'
+ el('lang').textContent=t('EN','中文')
+ el('cta').textContent=t('播放影片','Play film')+' · '+el('duration').textContent
+ el('photos').textContent=t('4K 图集 ↗','4K gallery ↗')
+ el('photos').href='gallery.html?lang='+suffix
+ el('tour').href='campus.html?lang='+suffix
+ el('go').href=el('tour').href+'&load=1'
+ el('tour').textContent=t('3D 漫游 ↗','Explore in 3D ↗')
+ el('note').textContent=t('独立制作的三维校园短片','An independent 3D campus film')
+ el('direct').textContent=t('直接打开 MP4 ↗','Open MP4 ↗')
+ el('direct').href=v.querySelectorAll('source')[compact?0:1].src
+ el('warning').textContent=t('完整 3D 校园需另外下载约 140 MB，部分手机可能因内存不足关闭页面。建议在电脑上体验。','The full campus loads about 140 MB and may exceed phone memory. A desktop browser is recommended.')
+ el('stay').textContent=t('继续看片','Stay here')
+ el('go').textContent=t('加载完整版','Load anyway')
+}
+lang()
+el('tour').onclick=e=>{if(compact){e.preventDefault();el('size').showModal()}}
+el('stay').onclick=()=>el('size').close()
+el('lang').onclick=()=>{zh=!zh;lang()}
+v.controls=false;btn.hidden=false
+const media=el('direct').href
+const hls=compact&&Boolean(v.canPlayType('application/vnd.apple.mpegurl'))
+let ready=false,triedFile=false
+const cue=Number(new URL(location).searchParams.get('t'))
+if(cue>0&&cue<40)v.addEventListener('loadedmetadata',()=>{if(cue<v.duration)v.currentTime=cue},{once:true})
+function play(){
+ btn.hidden=true;v.controls=true
+ v.play().catch(()=>{if(!v.error&&!triedFile){btn.hidden=false;v.controls=false}})
+}
+btn.onclick=()=>{
+ if(!ready){ready=true;v.src=hls?media.replace('.mp4','.m3u8'):media}
+ play()
+}
+v.onerror=async()=>{
+ if(!ready||triedFile)return
+ triedFile=true
+ try{
+  const r=await fetch(media)
+  if(!r.ok)throw new Error('No video')
+  v.src=URL.createObjectURL(await r.blob())
+  play()
+ }catch{btn.hidden=false;v.controls=true;el('cta').textContent=zh?'打开 MP4':'Open MP4';btn.onclick=()=>location.assign(media)}
+}
+v.onplay=()=>{btn.hidden=true;v.controls=true}
+v.onended=()=>{v.controls=false;btn.hidden=false}
+window.addEventListener('pagehide',()=>v.pause())
+</script>
+</body></html>

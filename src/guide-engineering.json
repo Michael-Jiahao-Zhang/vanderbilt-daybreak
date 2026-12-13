@@ -1,0 +1,282 @@
+{
+  "sony": {
+    "zh": [
+      "这座红砖楼曾是 Sony Music 的办公楼，Vanderbilt 如今称它为 17th & Horton。",
+      "这里原是 1916 年建成的疗养院。Vanderbilt 于 2014 年买下这座楼。2024 年翻修后，数据科学研究所、计算机科学团队和 Peabody 的 LIVE 项目在这里共用研究空间。College of Connected Computing 的学业服务办公室设在四楼。"
+    ],
+    "en": [
+      "Vanderbilt now calls this former Sony Music office building 17th & Horton.",
+      "Built in 1916 as a convalescent home, the property became part of Vanderbilt in 2014. The 2024 renovation brought together the Data Science Institute, computer science researchers and Peabody’s LIVE initiative. The College of Connected Computing’s academic services office is on the fourth floor."
+    ],
+    "sources": [
+      {
+        "title": "17th and Horton renovations · Vanderbilt News",
+        "url": "https://news.vanderbilt.edu/2024/02/08/vanderbilt-invests-in-research-space-to-bolster-faculty-productivity/"
+      },
+      {
+        "title": "Academic Services · College of Connected Computing",
+        "url": "https://computing.vanderbilt.edu/academic-services-2/"
+      }
+    ]
+  },
+  "sony-steps": {
+    "zh": [
+      "从 Horton Avenue 一侧看，两边的台阶在平台会合，再往上就是门廊。",
+      "数据科学研究所就在二楼。这里的 AI Fridays 面向全校师生，可以带着手头的数据来讨论研究方法，也可以参加 AI Deep Dives，和数据科学家一起琢磨怎样用深度学习解决研究问题。"
+    ],
+    "en": [
+      "From Horton Avenue, the stairs on either side lead to a shared landing below the portico.",
+      "The Data Science Institute is on the second floor. During AI Fridays, students and faculty can bring a project to open office hours for advice on methods. At AI Deep Dives, they work with data scientists to see where deep learning might help."
+    ],
+    "sources": [
+      {
+        "title": "AI Fridays · Data Science Institute",
+        "url": "https://www.vanderbilt.edu/datascience/ai-fridays/"
+      },
+      {
+        "title": "Data Science Institute · Location",
+        "url": "https://www.vanderbilt.edu/datascience/contact/"
+      }
+    ]
+  },
+  "isis": {
+    "zh": [
+      "2009 年，工程学院宣布两家研究所将迁入 Music Row 这座曾供音乐公司办公的红砖楼。",
+      "其中一所是 1998 年成立的 ISIS。2026 年 9 月，学校宣布研究所更名为 Institute for Convergent Software Integrated Systems（ICONS）。团队研究软件、人工智能与人的行为如何共同影响自动驾驶和基础设施等复杂系统。"
+    ],
+    "en": [
+      "In 2009, Vanderbilt announced that two engineering institutes would move into these former music industry offices on Music Row.",
+      "One was ISIS, founded in 1998. In September 2026, Vanderbilt announced the institute’s new name, the Institute for Convergent Software Integrated Systems (ICONS). Its researchers study how software, artificial intelligence and human behavior interact in complex systems such as autonomous vehicles and infrastructure."
+    ],
+    "sources": [
+      {
+        "title": "The move to Music Row · School of Engineering",
+        "url": "https://engineering.vanderbilt.edu/2009/07/15/vuse-space-defense-institutes-gain-new-home-on-music-row/"
+      },
+      {
+        "title": "From ISIS to ICONS · Vanderbilt News",
+        "url": "https://news.vanderbilt.edu/2026/09/15/renowned-vanderbilt-institute-for-software-integrated-systems-renamed-icons/"
+      }
+    ]
+  },
+  "isis-detail": {
+    "zh": [
+      "从 16th Avenue South 看，1025 号的大门向内退了一段，藏在两翼之间。",
+      "楼里还有研究电子器件的 ISDE，地址是 200 室。它和当时的 ISIS 一道迁到 Music Row。研究人员在这里探索太空辐射会怎样影响计算机和其他电子设备的运行。"
+    ],
+    "en": [
+      "Look for number 1025 on 16th Avenue South. The entrance sits back between the two wings.",
+      "Suite 200 is home to the Institute for Space and Defense Electronics (ISDE), which moved to Music Row alongside ISIS. One question its researchers investigate is how radiation in space affects the performance of computers and other electronics."
+    ],
+    "sources": [
+      {
+        "title": "ISDE · Location on Music Row",
+        "url": "https://www.vanderbilt.edu/isde/connect-with-us/"
+      },
+      {
+        "title": "Two institutes on Music Row · School of Engineering",
+        "url": "https://engineering.vanderbilt.edu/2009/07/15/vuse-space-defense-institutes-gain-new-home-on-music-row/"
+      }
+    ]
+  },
+  "kirkland-detail": {
+    "zh": [
+      "沿石阶向上看，两道黑色栏杆一直延伸到浅色石砌的尖拱门前。",
+      "学校在翻修时调整了地面坡度，并增设坡道，让两处底层入口都方便通行。施工人员还在奠基石里发现了一个 1874 年埋下的时间胶囊。校方在 2023 年夏天打开了它。"
+    ],
+    "en": [
+      "Look up the steps to the pale stone arch framed by black railings.",
+      "Vanderbilt reshaped the ground and added ramps to improve access to both ground-level entrances. During the renovation, workers found a time capsule sealed inside the cornerstone in 1874. University staff opened it in the summer of 2023."
+    ],
+    "sources": [
+      {
+        "title": "Kirkland Hall renovation and time capsule · FutureVU",
+        "url": "https://www.vanderbilt.edu/futurevu/kirkland-hall-renovation/"
+      }
+    ]
+  },
+  "stevenson-detail": {
+    "zh": [
+      "今天由实验楼围合的中庭，曾有一条穿过树林、通往校长家的砖路。",
+      "20 世纪 20 年代，校长 James Kirkland 常沿这条路从办公室走回家。1963 年，学校开始在这里兴建理科楼群。校方树木园对照历年照片，发现上层庭院里的一棵大悬铃木早在 1959 年的航拍照中就已清晰可见。"
+    ],
+    "en": [
+      "A brick path once ran through the woods here, where science buildings now surround a courtyard.",
+      "In the 1920s Chancellor James Kirkland often walked home from his office along this path. Construction of the science complex began in 1963. Comparing photographs, the Vanderbilt Arboretum traced a giant sycamore in the upper courtyard back to an aerial view from 1959."
+    ],
+    "sources": [
+      {
+        "title": "The Chancellor’s Walk · Vanderbilt Arboretum",
+        "url": "https://lamp.vanderbilt.edu/trees/pages/chancellors-walk"
+      }
+    ]
+  },
+  "esb": {
+    "zh": [
+      "实验楼旁的弧形玻璃建筑是 Innovation Pavilion，里面有面向全校的创客空间 The Wond’ry。",
+      "学生可以在 The Wond’ry 做电路、缝制织物，也可以提交设计文件，制作 3D 打印或激光切割的零件。隔壁的 ESB 则为研究团队提供精密仪器和由纳米科学与工程研究所（VINSE）管理的洁净室。"
+    ],
+    "en": [
+      "The curved glass Innovation Pavilion beside the labs houses The Wond’ry, a place to make prototypes across disciplines.",
+      "Students can work on circuits and textiles or submit designs for 3D printing and laser cutting. Next door, the Engineering and Science Building offers researchers precision instrumentation and a cleanroom run by the Vanderbilt Institute of Nanoscale Science and Engineering (VINSE)."
+    ],
+    "sources": [
+      {
+        "title": "Engineering and Science Building · Shared facilities",
+        "url": "https://www.vanderbilt.edu/esb/"
+      },
+      {
+        "title": "Making and Design · The Wond’ry",
+        "url": "https://www.vanderbilt.edu/the-wondry/making-and-design/"
+      },
+      {
+        "title": "Innovation Pavilion · School of Engineering",
+        "url": "https://engineering.vanderbilt.edu/2016/09/22/vanderbilt-launches-the-wondry-at-its-new-innovation-pavilion/"
+      }
+    ]
+  },
+  "fgh": {
+    "zh": [
+      "Design Day 当天，工程专业的毕业生在这里展示由教师和业界导师指导的设计项目。",
+      "Featheringill Hall 与 Jacobs Hall 组成的楼群于 2002 年建成。楼内的 Adams Atrium 也是计算机科学学生展示作品的地方。2026 年秋季的项目里，有一组学生研究怎样让汽车提前调速，减少车流中反复出现的急停和起步。"
+    ],
+    "en": [
+      "On Design Day, engineering seniors present projects they developed with faculty and industry mentors.",
+      "Featheringill Hall and Jacobs Hall form a complex completed in 2002. Computer science students also exhibit their work in Adams Atrium. One project in the fall 2026 showcase explored how anticipating changes in traffic speed could prevent stop-and-go waves."
+    ],
+    "sources": [
+      {
+        "title": "Design Day · School of Engineering",
+        "url": "https://engineering.vanderbilt.edu/academics/undergraduate/design-day/"
+      },
+      {
+        "title": "CS Immersion Showcase · College of Connected Computing",
+        "url": "https://computing.vanderbilt.edu/cs-immersion-showcase/"
+      },
+      {
+        "title": "Engineering history · School of Engineering",
+        "url": "https://engineering.vanderbilt.edu/125-anniversary/"
+      }
+    ]
+  },
+  "stevenson": {
+    "zh": [
+      "1962 年，路过 Stevenson Center 圆楼的人可以隔着玻璃墙看见里面的大型计算机。",
+      "2000 年，学校保留了圆楼的外形，将它改作生物分子核磁共振研究中心。楼群中的 Science and Engineering Library 则为理工科师生提供自习室，馆员也会帮助他们查找科研文献。"
+    ],
+    "en": [
+      "In 1962, passersby could see a mainframe computer through the glass walls of Stevenson’s round building.",
+      "Vanderbilt preserved the distinctive structure and converted it into a center for biomolecular nuclear magnetic resonance in 2000. Elsewhere in the complex, the Science and Engineering Library offers study rooms and help finding research literature."
+    ],
+    "sources": [
+      {
+        "title": "History of computing · ACCRE",
+        "url": "https://www.vanderbilt.edu/accre/history/"
+      },
+      {
+        "title": "Science and Engineering Library · Heard Libraries",
+        "url": "https://www.library.vanderbilt.edu/science/"
+      }
+    ]
+  },
+  "olin": {
+    "zh": [
+      "立面上成排的混凝土竖肋背后，是为化工和材料等工程学科建造的教室和实验室。",
+      "这座九层楼于 1974 年建成，建造经费来自 F. W. Olin 基金会的 400 万美元捐款。今天，材料科学的博士生仍在这里答辩。2026 年春季，132 室的一场答辩就讨论了如何焊接具有形状记忆的镍钛合金薄片。"
+    ],
+    "en": [
+      "Rows of concrete fins shade Olin Hall’s classrooms and labs for chemical engineering and materials science.",
+      "A $4 million gift from the F. W. Olin Foundation funded the nine-story building, completed in 1974. Materials science students still defend their dissertations here. A spring 2026 defense in Room 132 examined how to weld thin sheets of nitinol, a shape-memory alloy."
+    ],
+    "sources": [
+      {
+        "title": "Olin Hall history · School of Engineering",
+        "url": "https://engineering.vanderbilt.edu/125-anniversary/"
+      },
+      {
+        "title": "Materials science dissertation defense · VINSE",
+        "url": "https://www.vanderbilt.edu/vinse/2026/03/23/dissertation-defense-brayden-terry-interdisciplinary-materials-science/"
+      }
+    ]
+  },
+  "fallyn": {
+    "zh": [
+      "在 Midtown，Fallyn Apartments 与 Hotel Fraye 共用一座五层停车裙楼。",
+      "住宅塔楼高 26 层，有 347 套公寓。临 Broadway 一侧是 16 层的酒店。从空中看，两栋楼沿不同街道展开，中间留出露台。这里属于校园周边街区。"
+    ],
+    "en": [
+      "Fallyn Apartments and Hotel Fraye share a five-level parking podium in Midtown.",
+      "The 26-story residential tower has 347 apartments. The 16-story hotel faces Broadway. From above, the two buildings frame a terrace between the streets just beyond campus."
+    ],
+    "sources": [
+      {
+        "title": "Fallyn · Midtown Nashville",
+        "url": "https://livefallyn.com/"
+      },
+      {
+        "title": "Fallyn Apartments and Hotel Fraye · SK&A",
+        "url": "https://skaengineers.com/projects/fallyn-apartments-and-hotel-fraye/"
+      }
+    ]
+  },
+  "fallyn-entry": {
+    "zh": [
+      "公寓入口位于 110 19th Avenue S，靠近 Broadway。",
+      "从这侧抬头，可以看到深色外墙上的一排排阳台。沿街转向 Broadway，酒店立面的竖向窗带与住宅的水平阳台形成对照。"
+    ],
+    "en": [
+      "The apartments open onto 19th Avenue South at number 110, near Broadway.",
+      "Look up from the entrance to see stacked balconies along the dark façade. Around the corner on Broadway, the hotel windows form tall vertical bands."
+    ],
+    "sources": [
+      {
+        "title": "Fallyn · Midtown Nashville",
+        "url": "https://livefallyn.com/"
+      },
+      {
+        "title": "Fallyn Apartments and Hotel Fraye · SK&A",
+        "url": "https://skaengineers.com/projects/fallyn-apartments-and-hotel-fraye/"
+      }
+    ]
+  },
+  "hattiebs": {
+    "zh": [
+      "Fallyn Apartments 旁的这家小店，是 Hattie B’s 的第一家门店。",
+      "Bishop 父子最初在自家餐馆里试调炸鸡的辣味配方，后来还让顾客挑选辣度。2012 年 8 月 9 日，他们在 Broadway 旁的 112 19th Ave S 开了这家专做纳什维尔辣炸鸡的店。"
+    ],
+    "en": [
+      "The little restaurant beside Fallyn Apartments is the original Hattie B’s.",
+      "The Bishops, father and son, tested spice blends for fried chicken at their family restaurant and began offering customers a choice of heat levels. On August 9, 2012, they opened this Nashville hot chicken shop at 112 19th Ave S, just off Broadway."
+    ],
+    "sources": [
+      {
+        "title": "Hattie B’s · Our Story",
+        "url": "https://www.hattieb.com/about-us"
+      },
+      {
+        "title": "Hattie B’s · Midtown Nashville",
+        "url": "https://www.hattieb.com/catering"
+      }
+    ]
+  },
+  "hattiebs-detail": {
+    "zh": [
+      "从 Fallyn 的 110 号门口沿街走到 112 号，就能看见墙上的彩色爱心。",
+      "红色雨棚下，黑色六边形招牌上斜写着白色的 Hattie B’s。仔细看，HOT 的三个字母各占一个圆点。招牌左边是餐厅入口和有顶露台。"
+    ],
+    "en": [
+      "Follow the sidewalk from Fallyn at number 110 to the colorful hearts at number 112.",
+      "Beneath the red awning, the white Hattie B’s script runs diagonally across a black hexagon. Look closely at the three circles above it. Each holds one letter of HOT. The entrance and covered patio sit to the left of the sign."
+    ],
+    "sources": [
+      {
+        "title": "Hattie B’s · Midtown Nashville",
+        "url": "https://www.hattieb.com/catering"
+      },
+      {
+        "title": "Hattie B’s · Our Story",
+        "url": "https://www.hattieb.com/about-us"
+      }
+    ]
+  }
+}

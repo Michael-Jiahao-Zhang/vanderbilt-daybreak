@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vanderbilt · The Hills at Daybreak</title>
+<meta name="description" content="An independent 3D portrait of Vanderbilt University in Nashville. Visit twelve views and walk the campus in your browser.">
+<meta name="theme-color" content="#141611">
+
+<link rel="stylesheet" href="screen.css?v=cinema">
+<link rel="icon" href="sun.svg">
+<style>
+.repo-link{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:0;padding:0;flex:none;border-radius:50%;box-sizing:border-box;vertical-align:middle}
+.repo-link img{width:19px;height:19px;filter:brightness(0) invert(1);opacity:.92;display:block}
+.repo-link:hover,.repo-link:focus-visible{background:#ffffff24;outline:1px solid #eacf9c}
+nav .repo-link{margin:0 -7px}
+@media(max-width:440px){.brand{font-size:.69rem;letter-spacing:.08em}nav{gap:9px}#lang{padding-left:9px}}
+@media(max-width:365px){.brand span{display:none}}
+</style></head>
+<body>
+<main>
+  <img id="back" src="cover.jpg" alt="Wyatt Center">
+  <header>
+    <div class="brand"><img src="sun.svg" alt=""><span>Nashville, Tennessee</span></div>
+    <nav><a href="./" data-zh="影片" data-en="Film">Film</a><button id="about" data-en="About" data-zh="关于"></button><a class="repo-link" href="https://github.com/Michael-Jiahao-Zhang/vanderbilt-daybreak" target="_blank" rel="noopener noreferrer" aria-label="GitHub · Vanderbilt Daybreak" title="GitHub"><img src="github.svg" alt="" width="19" height="19"></a><button id="lang"></button></nav>
+  </header>
+  <section>
+    <div class="eyebrow">The Hills at Daybreak</div>
+    <h1>Vanderbilt</h1>
+    <div class="buttons">
+      <button id="play" class="solid" hidden><svg viewBox="0 0 24 24"><path d="M5.7 3.68Q5.7 2.25 7 3L21 11Q22.5 12 21 13L7 21Q5.7 21.75 5.7 20.32Z" fill="currentColor"/></svg><span data-zh="播放影片" data-en="Watch film"></span><small>00:40</small></button>
+      <a id="explore"><svg viewBox="0 0 24 24"><path d="M2 6.5 12 1l10 5.5V17l-10 6-10-6zM2 6.5 12 12l10-5.5M12 12v11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span data-zh="进入 3D 校园" data-en="Explore in 3D"></span></a>
+    </div>
+  </section>
+  <footer>
+    <div id="bar">
+      <div class="current" aria-live="polite"><span id="number"></span><strong id="landmark"></strong></div>
+      <button id="expand" aria-label="4K gallery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg><span data-en="4K gallery" data-zh="4K 图集"></span></button>
+      <button id="seek" hidden><span data-zh="从这里播放" data-en="Play from here"></span> <time></time> ▸</button>
+      <div class="controls"><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></div>
+    </div>
+    <div id="rail"></div>
+  </footer>
+</main>
+<dialog id="theater"><div class="dialogBar"><div class="eyebrow">The Hills at Daybreak</div><button class="close" aria-label="Close">×</button></div>
+  <video playsinline controls preload="none" poster="cover.jpg"></video>
+  <div class="under"><strong id="here"></strong><a id="enter" data-zh="进入 3D 校园 ↗" data-en="Explore in 3D ↗"></a></div>
+</dialog>
+<dialog id="photos">
+  <div class="dialogBar"><strong id="caption"></strong><button class="close" aria-label="Close">×</button></div>
+  <div id="pan"><img draggable="false" id="full" alt=""></div>
+  <div class="under"><button id="zoom">100%</button><div class="controls"><button id="before" aria-label="Previous">←</button><span id="count"></span><button id="after" aria-label="Next">→</button></div><a id="original" download data-zh="下载原图" data-en="Save 4K"></a></div>
+</dialog>
+<dialog id="notes"><div class="dialogBar"><div class="eyebrow" data-zh="关于作品" data-en="About the project"></div><button class="close" aria-label="Close">×</button></div>
+<h2>Vanderbilt</h2>
+<p data-zh="这是独立制作的虚拟校园。画面由 Blender Cycles 渲染，建筑细节、植被和人物经过艺术化重建。作品与校方无隶属关系。" data-en="An independent, unofficial portrait of Vanderbilt University, rendered in Blender Cycles. Architectural details, planting and people are artistic reconstructions."></p>
+<p data-zh="选择下方的画面，再进入对应地点。3D 校园需另外加载约 140 MB，推荐使用桌面浏览器。用 WASD 移动，拖动转向，飞行时按空格上升。" data-en="Select a view, then enter that location in 3D. The campus loads separately (about 140 MB). Use a desktop browser for best results. Move with WASD, drag to look around and press Space in flight to rise."></p>
+<p class="credits">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · USGS 3DEP · Poly Haven · <a href="THREE-LICENSE.txt">Three.js</a><br><a href="GEODATA.md" data-zh="地理数据" data-en="Geodata"></a> · <a href="SOURCES.md" data-zh="建筑参考" data-en="Sources"></a></p>
+</dialog>
+<script src="cuts.js?v=cinema"></script><script src="screen.js?v=cinema"></script>
+</body></html>

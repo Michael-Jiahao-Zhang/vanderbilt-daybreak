@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+*.log
+*.blend*
+__pycache__/
+.venv/
+outputs/
+film/feature/frames/
+film/feature/portraits/
+film/feature/logs/
+film/feature/record/
+film/feature/master/
+film/feature/proof/
+film/feature/status.json
+film/feature/render.lock

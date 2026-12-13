@@ -1,0 +1,7 @@
+{
+  "materials/bark_brown_02_diff.jpg": "texture-1.jpg",
+  "materials/bark_brown_02_nor_gl.jpg": "texture-0.jpg",
+  "skies/kloofendal_48d_partly_cloudy_puresky.hdr": "texture-2.hdr",
+  "skies/qwantani_dusk_2_puresky.hdr": "texture-3.hdr",
+  "materials/leafy_grass_diff.jpg": "texture-4.jpg"
+}
